@@ -4,6 +4,16 @@ A Nushell module that auto-pairs brackets and quotes as you type.
 
 ![Terminal recording: brackets and quotes close themselves as they are typed, and backspace removes both](https://github.com/user-attachments/assets/bc19454d-eb07-46c6-8917-615df02d7c58)
 
+> [!NOTE]
+> Nushell 0.118.0 added built-in auto-pairing for brackets and quotes.
+> We recommend using it instead of autopair.nu by adding the following to your config:
+>
+> ```nu
+> $env.config.auto_pairs.enable = true
+> ```
+>
+> autopair.nu stays maintained for older Nushell versions for the time being.
+
 ## Install
 
 ### With Nix
