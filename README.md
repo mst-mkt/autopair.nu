@@ -70,8 +70,9 @@ The link is needed because nupm installs scripts outside the autoload directorie
 - (Nushell 0.115.x only) The prompt is duplicated on every keystroke once it reaches the bottom row of the terminal
   - Fixed in [nushell/reedline#1196](https://github.com/nushell/reedline/issues/1196), shipped in Nushell 0.116.0
 - A selection is not deleted by backspace, and not replaced by a typed pair character
-  - The keybindings run as host commands, and `commandline` cannot read the selection
-  - Needs `commandline get-selection` from [nushell/nushell#18938](https://github.com/nushell/nushell/pull/18938)
+  - The keybindings run as host commands, and `commandline` could not read the selection
+  - The selection can be read with `commandline get-selection`, added in Nushell 0.118.0 by [nushell/nushell#18938](https://github.com/nushell/nushell/pull/18938)
+    - autopair.nu will not support selections, as the same release added built-in auto-pairing
 
 ## Development
 
